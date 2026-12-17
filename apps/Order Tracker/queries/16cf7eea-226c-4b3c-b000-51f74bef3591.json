@@ -1,0 +1,13 @@
+{
+  "id": "16cf7eea-226c-4b3c-b000-51f74bef3591",
+  "name": "listOrders",
+  "options": {
+    "table_id": "d418311e-0905-4864-96d0-96ee7cc67273",
+    "operation": "list_rows",
+    "list_rows": {}
+  },
+  "dataSourceId": "4c67ff58-2900-476d-8f21-857c5e6cc35e",
+  "appVersionId": "c01e9243-7c56-409f-be10-921014de7ce3",
+  "kind": "tooljetdb",
+  "dataSourceType": "static"
+}

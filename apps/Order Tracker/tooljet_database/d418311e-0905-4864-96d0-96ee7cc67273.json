@@ -1,0 +1,54 @@
+{
+  "id": "d418311e-0905-4864-96d0-96ee7cc67273",
+  "table_name": "orders",
+  "schema": {
+    "columns": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "column_default": "nextval(\"workspace_707f4f0a-f29d-44ed-82a8-bc16894ba294\".\"a28b8c08-86ac-4946-a876-627a6e5eaa6b_id_seq\"",
+        "character_maximum_length": null,
+        "numeric_precision": 32,
+        "constraints_type": {
+          "is_not_null": true,
+          "is_primary_key": true,
+          "is_unique": false
+        },
+        "keytype": "PRIMARY KEY",
+        "column_id": "1e7e1c0a-0b4d-4ef9-8452-33b14f471d41",
+        "configurations": {}
+      },
+      {
+        "column_name": "customer",
+        "data_type": "character varying",
+        "column_default": null,
+        "character_maximum_length": null,
+        "numeric_precision": null,
+        "constraints_type": {
+          "is_not_null": false,
+          "is_primary_key": false,
+          "is_unique": false
+        },
+        "keytype": "",
+        "column_id": "1eb60481-4e4b-4231-9b8d-4c22f2c2938d",
+        "configurations": {}
+      },
+      {
+        "column_name": "amount",
+        "data_type": "integer",
+        "column_default": null,
+        "character_maximum_length": null,
+        "numeric_precision": 32,
+        "constraints_type": {
+          "is_not_null": false,
+          "is_primary_key": false,
+          "is_unique": false
+        },
+        "keytype": "",
+        "column_id": "4e988540-8e48-4931-999b-c60a40b12da4",
+        "configurations": {}
+      }
+    ],
+    "foreign_keys": []
+  }
+}
